@@ -1,0 +1,1 @@
+{"schema":"SRC_LDAR","readSchema":"","ingestion":{"profile":"DIRECT"},"poTable":"","tables":[],"sample":[],"note":"Shared with use case 12. Not available in this use case yet: no bronze data or staging adapter. Repairs come from SAP PM orders.","unavailable":true}

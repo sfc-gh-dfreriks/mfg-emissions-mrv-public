@@ -1,0 +1,1 @@
+{"ready":false,"message":"Metadata layer not built yet: run the dbt metadata models (CONFIG.FIELD_MAPPING).","objects":["FACILITY","EMISSION_SOURCE","ACTIVITY_DATA","MEASUREMENT","EMISSION_ESTIMATE","REPORTED_EMISSION","REPAIR_ORDER"]}

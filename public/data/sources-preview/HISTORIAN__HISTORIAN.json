@@ -1,0 +1,1 @@
+{"schema":"SRC_HISTORIAN","readSchema":"","ingestion":{"profile":"DIRECT"},"poTable":"","tables":[],"sample":[],"note":"Shared with use case 12. Not available in this use case yet: no bronze data or staging adapter. Flare and vent volumes come from SAP EHS activity data.","unavailable":true}

@@ -1,0 +1,23 @@
+{
+  "askCortexPage": {
+    "topic": "general",
+    "suggestions": [
+      "What did we emit by facility and source, and where does measurement disagree with what we report?",
+      "Which compressor station's CEMS readings run hottest against our activity-based estimates?",
+      "How long did the FAC-P200-WP4 super-emitter run before it was repaired, and how much methane did it release?",
+      "Did G100-FLARE flare more in Q1 2026 than in earlier quarters?",
+      "What is our EPA Waste Emissions Charge exposure, and how close are facilities to the threshold?",
+      "What would we lose by reading SAP from BDC instead of ECC tables?"
+    ]
+  },
+  "pages": {
+    "overview": {"topic": "overview", "suggestions": ["Where is methane escaping our inventory, and which issue is biggest?", "Which plants emit the most CO2e?", "How have emissions trended by quarter?"]},
+    "inventory": {"topic": "inventory", "suggestions": ["Which facilities and facility types emit the most?", "How do combustion, venting, fugitives and flaring compare?", "How did G100-FLARE flaring in Q1 2026 compare with prior quarters?"]},
+    "measured": {"topic": "measured", "suggestions": ["Which station's CEMS readings run furthest above our estimates?", "Is the FAC-P100-CS2 CEMS gap persistent or a one-off?", "Which satellite detections crossed the super-emitter threshold?", "How do our estimates compare with what we reported under Subpart W?"]},
+    "intensity": {"topic": "intensity", "suggestions": ["Which basin has the most methane?", "Which facilities concentrate our methane emissions?", "Can we compute kg CH4 per BOE today, and what is missing?"]},
+    "leak-repair": {"topic": "leak-repair", "suggestions": ["How many days passed between the FAC-P200-WP4 detection and the first completed repair?", "How much methane was released before repair?", "Which repair orders were raised for the super-emitter, and what did they cost?"]},
+    "regulatory-cost": {"topic": "regulatory-cost", "suggestions": ["What is our EPA Waste Emissions Charge for 2024 to 2026?", "Which facilities carry the largest gross carbon exposure?", "How close is our largest facility to the 25,000 t CO2e threshold?"]},
+    "coverage": {"topic": "coverage", "suggestions": ["Which source supplies each canonical emissions object?", "Why are LDAR and historian not available yet?", "What gaps would SAP BDC introduce?"]},
+    "data-sources": {"topic": "sources", "suggestions": ["What does each source supply, and what are the gaps?", "What changes if SAP is read from BDC?"]}
+  }
+}
