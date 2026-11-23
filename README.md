@@ -1,6 +1,6 @@
 # Emissions MRV & Methane Intelligence — public demo
 
-A static, no-login build of the **Emissions MRV & Methane Intelligence** app (Oil, Gas & Energy use case 14 in
+A static, no-login build of the **Emissions MRV & Methane Intelligence** app (Oil, Gas & Energy use case 33 in
 [`mfg-use-cases`](https://github.com/sfc-gh-dfreriks/mfg-use-cases)), deployed to GitHub Pages:
 
 **https://sfc-gh-dfreriks.github.io/mfg-emissions-mrv-public/**
@@ -40,8 +40,8 @@ Regulatory Cost · Source Coverage · Data Sources · Field Mapping · SAP Metad
 For live queries, source switching and free-text Ask Cortex, deploy from the source repo:
 ```bash
 git clone https://github.com/sfc-gh-dfreriks/mfg-use-cases
-cd mfg-use-cases/use_cases/14_emissions_mrv
+cd mfg-use-cases/use_cases/33_emissions_mrv
 bash tools/build_local.sh
 cd app && npm install && npm run dev  # http://localhost:5201
 ```
-See [use_cases/14_emissions_mrv/README.md](https://github.com/sfc-gh-dfreriks/mfg-use-cases/blob/main/use_cases/14_emissions_mrv/README.md) for full setup instructions.
+See [use_cases/33_emissions_mrv/README.md](https://github.com/sfc-gh-dfreriks/mfg-use-cases/blob/main/use_cases/33_emissions_mrv/README.md) for full setup instructions.
